@@ -86,7 +86,6 @@
       <scope>runtime</scope>
     </dependency>
 
-    <!-- Lombok على classpath أثناء التجميع، بدون تضمينه في الناتج -->
     <dependency>
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
